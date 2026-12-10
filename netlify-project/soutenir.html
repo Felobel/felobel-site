@@ -612,6 +612,54 @@
   @media (max-width:700px){
     .legal-bar .wrap{flex-direction:column; align-items:flex-start; text-align:left;}
   }
+
+  /* ---------- DON (Fonds des Amis de Felobel, Fondation Roi Baudouin) ---------- */
+  .don{background:var(--primary); color:var(--white); padding:30px 0 100px;}
+  .don-wave{display:block; line-height:0; background:var(--cream);}
+  .don .wrap{display:grid; grid-template-columns:1fr 1.05fr; gap:56px; align-items:center;}
+  .don .eyebrow{color:var(--cream);}
+  .don .eyebrow::before{background:var(--cream);}
+  .don h2{color:var(--white); font-size:clamp(2rem,3.8vw,2.9rem); line-height:1.14; margin-top:16px;}
+  .don h2 em{color:var(--cream); font-style:italic;}
+  .don-lead{color:rgba(255,253,248,0.88); max-width:470px; margin:18px 0 30px; font-size:1.02rem;}
+  .don-lead strong{color:var(--white);}
+  .don-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn-cream{
+    background:var(--cream); color:var(--primary); padding:16px 30px; border-radius:var(--r-pill);
+    text-decoration:none; font-weight:700; font-size:0.96rem; display:inline-flex; align-items:center; gap:8px;
+    box-shadow:0 8px 22px rgba(42,34,38,0.22); transition:transform .2s ease, background .2s ease;
+  }
+  .btn-cream:hover{background:var(--white); transform:translateY(-3px) rotate(-1deg);}
+  .btn-line{
+    border:2px solid rgba(252,234,207,0.7); color:var(--cream); padding:14px 26px; border-radius:var(--r-pill);
+    text-decoration:none; font-weight:700; font-size:0.96rem; transition:all .2s ease;
+  }
+  .btn-line:hover{background:var(--cream); color:var(--primary); transform:translateY(-3px);}
+  .don-card{background:var(--white); color:var(--ink); border-radius:var(--r-lg); padding:30px 30px 26px; box-shadow:0 24px 50px rgba(42,34,38,0.25); transform:rotate(1deg);}
+  .don-card h3{font-size:1.25rem; margin:0 0 4px;}
+  .don-card .sub{font-size:0.88rem; color:rgba(42,34,38,0.65); margin:0 0 18px;}
+  .don-grid{display:grid; grid-template-columns:1fr auto; gap:22px; align-items:start;}
+  .don-fields{display:flex; flex-direction:column; gap:12px; margin:0;}
+  .don-field dt{font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; font-weight:700; color:var(--primary); margin:0;}
+  .don-field dd{margin:2px 0 0; display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-family:'Jost',sans-serif; font-weight:600; font-size:1.08rem;}
+  .don-field.key dd{font-size:1.22rem;}
+  .don-field.key{background:var(--cream); border-radius:var(--r-md); padding:12px 14px; margin:2px -4px 0;}
+  .don-copy{font-family:'Work Sans',sans-serif; font-size:0.72rem; font-weight:700; border:1.5px solid rgba(42,34,38,0.2); background:transparent; color:var(--ink); border-radius:var(--r-pill); padding:3px 10px; cursor:pointer; transition:all .15s ease;}
+  .don-copy:hover{border-color:var(--primary); color:var(--primary);}
+  .don-copy.ok{background:var(--primary); border-color:var(--primary); color:var(--white);}
+  .don-qr{width:118px; text-align:center; font-size:0.72rem; color:rgba(42,34,38,0.6); line-height:1.35;}
+  .don-qr img{display:block; width:118px; height:118px; padding:0; background:var(--white); border:1.5px solid rgba(42,34,38,0.12); border-radius:14px; margin-bottom:8px;}
+  .don-legal{font-size:0.78rem; line-height:1.5; color:rgba(42,34,38,0.62); margin:20px 0 0; padding-top:16px; border-top:1px solid rgba(42,34,38,0.1);}
+  @media (max-width:920px){
+    .don .wrap{grid-template-columns:1fr; gap:40px;}
+    .don-card{transform:none;}
+  }
+  @media (max-width:520px){
+    .don-card{padding:24px 20px 20px;}
+    .don-grid{grid-template-columns:1fr;}
+    .don-qr{width:auto; display:flex; align-items:center; gap:14px; text-align:left;}
+    .don-qr img{width:96px; height:96px; margin:0; flex:none;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -802,6 +850,7 @@
         <span class="icon">💶</span>
         <h3>Don financier</h3>
         <p>Un soutien direct pour financer nos programmes et garder nos activités gratuites et accessibles.</p>
+        <a href="#don" style="display:inline-block; margin-top:10px; font-weight:700; color:var(--primary); text-decoration:none;">Faire un don ↓</a>
       </div>
       <div class="way-card">
         <span class="icon">🤝</span>
@@ -821,6 +870,43 @@
     </div>
   </div>
 </section>
+
+<div class="don-wave"><svg viewBox="0 0 1440 70" preserveAspectRatio="none" style="display:block;width:100%;height:70px;"><path d="M0,40 C 240,90 480,0 720,30 C 960,60 1200,10 1440,40 L1440,70 L0,70 Z" fill="#BF404D"></path></svg></div>
+<section class="don" id="don">
+  <div class="wrap">
+    <div data-reveal="">
+      <span class="eyebrow">Faire un don</span>
+      <h2>Votre don fait grandir <em>une voix.</em></h2>
+      <p class="don-lead">Les dons à Felobel passent par le <strong>Fonds des Amis de Felobel</strong>, géré par la Fondation Roi Baudouin. Ils financent des activités qui restent gratuites pour les jeunes. Dès 40&nbsp;€ par an, vous bénéficiez d'une <strong>réduction d'impôt de 30&nbsp;%</strong>.</p>
+      <div class="don-actions">
+        <a href="https://donate.kbs-frb.be/actions/FFO-Felobel?lang=fr_FR" class="btn-cream" target="_blank" rel="noopener">Faire un don en ligne →</a>
+      </div>
+    </div>
+    <div class="don-card" data-reveal="">
+      <h3>Par virement</h3>
+      <p class="sub">N'oubliez pas la communication structurée, elle permet d'attribuer votre don à Felobel.</p>
+      <div class="don-grid">
+        <dl class="don-fields">
+          <div class="don-field"><dt>Compte (IBAN)</dt><dd><span>BE10 0000 0000 0404</span><button type="button" class="don-copy" data-copy="BE10000000000404">Copier</button></dd></div>
+          <div class="don-field"><dt>Bénéficiaire</dt><dd>Fondation Roi Baudouin</dd></div>
+          <div class="don-field"><dt>BIC</dt><dd>GEBABEBB</dd></div>
+          <div class="don-field key"><dt>Communication structurée</dt><dd><span>+++623/4092/90094+++</span><button type="button" class="don-copy" data-copy="+++623/4092/90094+++">Copier</button></dd></div>
+        </dl>
+        <div class="don-qr"><img src="/assets/qr-don-frb.svg" alt="QR code vers la page de dons du Fonds des Amis de Felobel" width="118" height="118"><span>Scannez pour donner depuis votre téléphone</span></div>
+      </div>
+      <p class="don-legal">La Fondation Roi Baudouin apporte sa collaboration à cette initiative. Les dons belges à partir de 40&nbsp;€ par an faits à la Fondation bénéficient d'une réduction d'impôt de 30&nbsp;% du montant effectivement versé (art. 145/33 CIR). Seuls les donateurs dont la résidence fiscale est établie en Belgique reçoivent une attestation fiscale.</p>
+    </div>
+  </div>
+</section>
+<script>
+document.querySelectorAll('.don-copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-copy');
+    var done=function(){b.textContent='Copié';b.classList.add('ok');setTimeout(function(){b.textContent='Copier';b.classList.remove('ok');},1800);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){});}
+  });
+});
+</script>
 
 <section class="cta" style="background:var(--white);">
   <div class="wrap" style="grid-template-columns:1fr; text-align:center;">
