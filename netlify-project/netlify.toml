@@ -7,3 +7,9 @@
   from = "/api/livrables"
   to = "/.netlify/functions/livrables"
   status = 200
+
+# Ancienne page d'accueil supprimée le 10/12/2026 : renvoie vers l'accueil
+[[redirects]]
+  from = "/felobel-index*"
+  to = "/"
+  status = 301
