@@ -627,6 +627,19 @@
   .masonry-item.h3 .photo-slot{height:320px;}
   .masonry-item.h4 .photo-slot{height:230px;}
   @media (max-width:700px){ .masonry{columns:2 160px;} }
+  .masonry-item{position:relative; margin:0 0 20px; background:var(--cream);}
+  .masonry-item a{display:block; cursor:zoom-in;}
+  .masonry-item img{display:block; width:100%; height:auto; transition:transform .35s ease;}
+  .masonry-item:hover img{transform:scale(1.03);}
+  .masonry-item .credit{position:absolute; right:8px; bottom:8px; background:rgba(42,34,38,0.6); color:#fff; font-size:0.68rem; padding:2px 8px; border-radius:var(--r-pill); pointer-events:none;}
+  @media (max-width:700px){ .masonry{column-gap:12px;} .masonry-item{margin-bottom:12px;} }
+  .lb-overlay{position:fixed; inset:0; z-index:200; background:rgba(28,23,27,0.94); display:none; align-items:center; justify-content:center;}
+  .lb-overlay.open{display:flex;}
+  .lb-overlay img{max-width:92vw; max-height:86vh; border-radius:12px; box-shadow:0 20px 60px rgba(0,0,0,0.5);}
+  .lb-btn{position:absolute; background:rgba(255,253,248,0.12); color:#fff; border:0; width:48px; height:48px; border-radius:50%; font-size:1.6rem; line-height:48px; cursor:pointer;}
+  .lb-btn:hover{background:var(--primary);}
+  .lb-close{top:18px; right:18px;} .lb-prev{left:18px; top:50%; transform:translateY(-50%);} .lb-next{right:18px; top:50%; transform:translateY(-50%);}
+  .lb-count{position:absolute; bottom:18px; left:50%; transform:translateX(-50%); color:rgba(255,253,248,0.7); font-size:0.85rem;}
   /* ---------- LEGAL BAR ---------- */
   .legal-bar{
     background:var(--ink); color:rgba(255,253,248,0.55);
@@ -716,18 +729,68 @@
 <section class="masonry-section">
   <div class="wrap">
     <div class="masonry in" data-reveal="">
-      <div class="masonry-item h2"><div class="photo-slot"><span class="icon">🎤</span><small>Atelier</small></div></div>
-      <div class="masonry-item h3"><div class="photo-slot"><span class="icon">🏆</span><small>Finale Publiq</small></div></div>
-      <div class="masonry-item h1"><div class="photo-slot"><span class="icon">📸</span><small>EloMic</small></div></div>
-      <div class="masonry-item h4"><div class="photo-slot"><span class="icon">⚖️</span><small>Procès fictifs</small></div></div>
-      <div class="masonry-item h2"><div class="photo-slot"><span class="icon">🌍</span><small>Voyage au Maroc</small></div></div>
-      <div class="masonry-item h1"><div class="photo-slot"><span class="icon">🇪🇺</span><small>Éloquence et Europe</small></div></div>
-      <div class="masonry-item h3"><div class="photo-slot"><span class="icon">🤝</span><small>Rencontre</small></div></div>
-      <div class="masonry-item h2"><div class="photo-slot"><span class="icon">🏠</span><small>EloHub</small></div></div>
-      <div class="masonry-item h4"><div class="photo-slot"><span class="icon">🎙️</span><small>Podcast</small></div></div>
-      <div class="masonry-item h1"><div class="photo-slot"><span class="icon">📖</span><small>Recueil</small></div></div>
-      <div class="masonry-item h3"><div class="photo-slot"><span class="icon">🎓</span><small>Formation</small></div></div>
-      <div class="masonry-item h2"><div class="photo-slot"><span class="icon">🌟</span><small>Équipe</small></div></div>
+      <!-- GALERIE:DEBUT (généré par tools/galerie.py, ne pas modifier à la main) -->
+      <figure class="masonry-item"><a href="/images/galerie/024e94bf857e.webp" class="lb"><img src="/images/galerie/024e94bf857e.webp" width="1066" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/0662885de28b.webp" class="lb"><img src="/images/galerie/0662885de28b.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/0d244cf8a590.webp" class="lb"><img src="/images/galerie/0d244cf8a590.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/107b387466e9.webp" class="lb"><img src="/images/galerie/107b387466e9.webp" width="1280" height="853" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/146ea39bc792.webp" class="lb"><img src="/images/galerie/146ea39bc792.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/15a90ca41f5b.webp" class="lb"><img src="/images/galerie/15a90ca41f5b.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/182016562290.webp" class="lb"><img src="/images/galerie/182016562290.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/1a1e3cc2d215.webp" class="lb"><img src="/images/galerie/1a1e3cc2d215.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/1e8072f77af5.webp" class="lb"><img src="/images/galerie/1e8072f77af5.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/1ec8b7a2ca40.webp" class="lb"><img src="/images/galerie/1ec8b7a2ca40.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/2108cb24f6f4.webp" class="lb"><img src="/images/galerie/2108cb24f6f4.webp" width="1289" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/30d0782bbb99.webp" class="lb"><img src="/images/galerie/30d0782bbb99.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/31c5360410d5.webp" class="lb"><img src="/images/galerie/31c5360410d5.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/3cfa595028b2.webp" class="lb"><img src="/images/galerie/3cfa595028b2.webp" width="1600" height="1066" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/3df9223c41db.webp" class="lb"><img src="/images/galerie/3df9223c41db.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/3e899fed480f.webp" class="lb"><img src="/images/galerie/3e899fed480f.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/446f651a64a5.webp" class="lb"><img src="/images/galerie/446f651a64a5.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/4a33eb256406.webp" class="lb"><img src="/images/galerie/4a33eb256406.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/4a64960d6e7d.webp" class="lb"><img src="/images/galerie/4a64960d6e7d.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© Parlement européen</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/50a806b1521e.webp" class="lb"><img src="/images/galerie/50a806b1521e.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/53e25af7eb0f.webp" class="lb"><img src="/images/galerie/53e25af7eb0f.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/55edb8b80b25.webp" class="lb"><img src="/images/galerie/55edb8b80b25.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/5853e4e1fe36.webp" class="lb"><img src="/images/galerie/5853e4e1fe36.webp" width="831" height="1248" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/5b6c3faa47a3.webp" class="lb"><img src="/images/galerie/5b6c3faa47a3.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/5cb67c6f7bab.webp" class="lb"><img src="/images/galerie/5cb67c6f7bab.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/641b4b0a3cf2.webp" class="lb"><img src="/images/galerie/641b4b0a3cf2.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/6e6f4647a0fc.webp" class="lb"><img src="/images/galerie/6e6f4647a0fc.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/6e992132d1f1.webp" class="lb"><img src="/images/galerie/6e992132d1f1.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/76ac8579a743.webp" class="lb"><img src="/images/galerie/76ac8579a743.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/7c195b9ff6a5.webp" class="lb"><img src="/images/galerie/7c195b9ff6a5.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/8532d009de17.webp" class="lb"><img src="/images/galerie/8532d009de17.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/8590c9046634.webp" class="lb"><img src="/images/galerie/8590c9046634.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© Parlement européen</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/8a35231f83d6.webp" class="lb"><img src="/images/galerie/8a35231f83d6.webp" width="1212" height="910" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/8bda5848e7bd.webp" class="lb"><img src="/images/galerie/8bda5848e7bd.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/8e840e9c9fb6.webp" class="lb"><img src="/images/galerie/8e840e9c9fb6.webp" width="1247" height="832" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/964e525b8c63.webp" class="lb"><img src="/images/galerie/964e525b8c63.webp" width="1600" height="1066" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/98f4085f394f.webp" class="lb"><img src="/images/galerie/98f4085f394f.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/9a8349edcc78.webp" class="lb"><img src="/images/galerie/9a8349edcc78.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/a2eb5275ce2a.webp" class="lb"><img src="/images/galerie/a2eb5275ce2a.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/ae5cdb96259d.webp" class="lb"><img src="/images/galerie/ae5cdb96259d.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/b47a214af89c.webp" class="lb"><img src="/images/galerie/b47a214af89c.webp" width="1550" height="1033" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/b78270c9604e.webp" class="lb"><img src="/images/galerie/b78270c9604e.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/ba0f2a2da3f6.webp" class="lb"><img src="/images/galerie/ba0f2a2da3f6.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© Parlement européen</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/bdf189446c18.webp" class="lb"><img src="/images/galerie/bdf189446c18.webp" width="1600" height="1066" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/c03f01def03a.webp" class="lb"><img src="/images/galerie/c03f01def03a.webp" width="1600" height="1066" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/c5f878596030.webp" class="lb"><img src="/images/galerie/c5f878596030.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/c5fe3b84ffc2.webp" class="lb"><img src="/images/galerie/c5fe3b84ffc2.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/c6f4c245947e.webp" class="lb"><img src="/images/galerie/c6f4c245947e.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/d48c7d806ba9.webp" class="lb"><img src="/images/galerie/d48c7d806ba9.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/e04da0b51cdf.webp" class="lb"><img src="/images/galerie/e04da0b51cdf.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/e873c9078aee.webp" class="lb"><img src="/images/galerie/e873c9078aee.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/eb749c169519.webp" class="lb"><img src="/images/galerie/eb749c169519.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/ebde9c6905bd.webp" class="lb"><img src="/images/galerie/ebde9c6905bd.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/efe4a2e9a28c.webp" class="lb"><img src="/images/galerie/efe4a2e9a28c.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© PFWB</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/f0b446c48cd8.webp" class="lb"><img src="/images/galerie/f0b446c48cd8.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/f29652fc1a19.webp" class="lb"><img src="/images/galerie/f29652fc1a19.webp" width="1247" height="832" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/faef066c7df8.webp" class="lb"><img src="/images/galerie/faef066c7df8.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/fb23eda09fd7.webp" class="lb"><img src="/images/galerie/fb23eda09fd7.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <figure class="masonry-item"><a href="/images/galerie/fb26e456760a.webp" class="lb"><img src="/images/galerie/fb26e456760a.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a><span class="credit">© Parlement européen</span></figure>
+      <figure class="masonry-item"><a href="/images/galerie/fb991e53f1f9.webp" class="lb"><img src="/images/galerie/fb991e53f1f9.webp" width="1067" height="1600" loading="lazy" decoding="async" alt="Photo d'une activité Felobel"></a></figure>
+      <!-- GALERIE:FIN -->
     </div>
   </div>
 </section>
@@ -799,4 +862,29 @@
 
 
 
+<div class="lb-overlay" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button type="button" class="lb-btn lb-close" aria-label="Fermer">×</button>
+  <button type="button" class="lb-btn lb-prev" aria-label="Photo précédente">‹</button>
+  <img alt="">
+  <button type="button" class="lb-btn lb-next" aria-label="Photo suivante">›</button>
+  <span class="lb-count"></span>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.masonry a.lb')); if(!links.length) return;
+  var box=document.getElementById('lb'), img=box.querySelector('img'), cnt=box.querySelector('.lb-count'), i=0, x0=null;
+  function show(n){ i=(n+links.length)%links.length; img.src=links[i].getAttribute('href'); cnt.textContent=(i+1)+' / '+links.length; }
+  function open(n){ show(n); box.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ box.classList.remove('open'); document.body.style.overflow=''; }
+  links.forEach(function(a,n){ a.addEventListener('click',function(e){ e.preventDefault(); open(n); }); });
+  box.querySelector('.lb-close').onclick=close;
+  box.querySelector('.lb-prev').onclick=function(e){ e.stopPropagation(); show(i-1); };
+  box.querySelector('.lb-next').onclick=function(e){ e.stopPropagation(); show(i+1); };
+  box.addEventListener('click',function(e){ if(e.target===box) close(); });
+  document.addEventListener('keydown',function(e){ if(!box.classList.contains('open')) return;
+    if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(i-1); if(e.key==='ArrowRight') show(i+1); });
+  box.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+  box.addEventListener('touchend',function(e){ if(x0===null) return; var d=e.changedTouches[0].clientX-x0; if(Math.abs(d)>50) show(d<0?i+1:i-1); x0=null; });
+})();
+</script>
 </body></html>
