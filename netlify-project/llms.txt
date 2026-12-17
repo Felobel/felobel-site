@@ -25,6 +25,7 @@ Felobel s'adresse en priorité aux jeunes adultes qui ne se considèrent pas spo
 - [Livrables](https://felobel.be/livrables): vidéos, recueils, podcasts et rapports produits par les participants.
 - [Nos Photos](https://felobel.be/photos): galerie photo des activités.
 - [Nous soutenir](https://felobel.be/soutenir): comment soutenir financièrement ou bénévolement Felobel.
+- [Entreprises](https://felobel.be/entreprises): partenariats avec les entreprises (implication des équipes, visibilité, impact sociétal).
 - [Contact](https://felobel.be/contact): coordonnées et formulaire de contact.
 - [Inscriptions en cours](https://linktr.ee/felobel): lien centralisé (Linktree) vers toutes les inscriptions actives, mis à jour en temps réel.
 
