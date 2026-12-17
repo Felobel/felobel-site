@@ -868,6 +868,13 @@
     .ent-cta .wrap{grid-template-columns:1fr; gap:40px;}
     .cta-step:nth-child(2), .cta-step:nth-child(3){margin-left:0;}
   }
+  /* ---------- TOGGLE NOUS SOUTENIR / ENTREPRISES ---------- */
+  .page-toggle-wrap{text-align:center; margin-bottom:30px;}
+  .page-toggle{display:inline-flex; gap:4px; padding:5px; background:var(--white); border-radius:var(--r-pill); box-shadow:0 8px 22px rgba(42,34,38,0.08);}
+  .page-toggle a{padding:10px 24px; border-radius:var(--r-pill); font-weight:700; font-size:0.9rem; text-decoration:none; color:rgba(42,34,38,0.65); transition:background .2s ease, color .2s ease;}
+  .page-toggle a:hover{color:var(--primary);}
+  .page-toggle a[aria-current="page"]{background:var(--primary); color:var(--white); box-shadow:0 6px 16px rgba(191,64,77,0.28);}
+  @media (max-width:400px){ .page-toggle a{padding:9px 16px; font-size:0.85rem;} }
 </style>
 <script type="application/ld+json">
 {
@@ -935,7 +942,10 @@
 
 <section class="ent-hero">
   <div class="wrap">
-    <span class="eyebrow" style="justify-content:center;">Entreprises</span>
+    <div class="page-toggle-wrap"><nav class="page-toggle" aria-label="Choisir une page de soutien">
+      <a href="soutenir.html">Nous soutenir</a>
+      <a href="entreprises.html" aria-current="page">Entreprises</a>
+    </nav></div>
     <h1>Engagez votre entreprise aux côtés des jeunes qui <em>prennent la parole.</em></h1>
     <p class="lede">Chaque année, Felobel forme gratuitement plus de 1.500 jeunes à la prise de parole. Avec les entreprises, nous construisons des partenariats qui se vivent : vos équipes s'impliquent, votre nom accompagne nos programmes et l'impact se mesure.</p>
     <div class="hero-actions">

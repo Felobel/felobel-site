@@ -666,6 +666,13 @@
   .ent-strip .eyebrow::before{background:var(--salmon);}
   .ent-strip h3{color:var(--white); font-size:1.35rem; margin:8px 0 4px;}
   .ent-strip p{margin:0; font-size:0.92rem; color:rgba(255,253,248,0.72); max-width:560px;}
+  /* ---------- TOGGLE NOUS SOUTENIR / ENTREPRISES ---------- */
+  .page-toggle-wrap{text-align:center; margin-bottom:30px;}
+  .page-toggle{display:inline-flex; gap:4px; padding:5px; background:var(--white); border-radius:var(--r-pill); box-shadow:0 8px 22px rgba(42,34,38,0.08);}
+  .page-toggle a{padding:10px 24px; border-radius:var(--r-pill); font-weight:700; font-size:0.9rem; text-decoration:none; color:rgba(42,34,38,0.65); transition:background .2s ease, color .2s ease;}
+  .page-toggle a:hover{color:var(--primary);}
+  .page-toggle a[aria-current="page"]{background:var(--primary); color:var(--white); box-shadow:0 6px 16px rgba(191,64,77,0.28);}
+  @media (max-width:400px){ .page-toggle a{padding:9px 16px; font-size:0.85rem;} }
 </style>
 <script type="application/ld+json">
 {
@@ -741,7 +748,10 @@
 
 <section class="sout-hero">
   <div class="wrap">
-    <span class="eyebrow" style="justify-content:center;">Nous soutenir</span>
+    <div class="page-toggle-wrap"><nav class="page-toggle" aria-label="Choisir une page de soutien">
+      <a href="soutenir.html" aria-current="page">Nous soutenir</a>
+      <a href="entreprises.html">Entreprises</a>
+    </nav></div>
     <h1>Soutenir Felobel, c'est faire grandir une voix.</h1>
     <p class="lede">Soutenir Felobel, c'est permettre à des jeunes d'apprendre à s'exprimer, de prendre confiance, de sortir de leur bulle, de s'ouvrir au monde, de se connecter à la société et de devenir acteurs de changement. C'est préparer ces adultes et futurs citoyens aux enjeux de demain : les aider à défendre leurs idées, à échanger, et à créer des ponts entre les individus.</p>
     <div class="hero-crowd in" data-reveal="">
